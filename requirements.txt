@@ -1,0 +1,9 @@
+# Core dependencies
+pandas
+numpy
+scikit-learn
+streamlit
+
+# Optional: Uncomment to enable Hugging Face BERT Transformer classification
+# torch
+# transformers
